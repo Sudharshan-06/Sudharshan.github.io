@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title> Sudharshan | Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <h2 class="logo">Sudharshan</h2>
+
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="home" class="hero">
+            <h1>Hello, I'm <span>Sudharshan</span></h1>
+            <p>BTech Student | DevOps & Cloud Enthusiast</p>
+            <button onclick="scrollToSection('projects')">View  Projects</button>
+        </section>
+
+        <section id="about" class="about">
+            <h2>About Me</h2>
+            <p>I am a BTech student passionate about DevOps, Cloud and Automation.
+                Currently learning Docker, Terraform, Linux and AWS. 
+                I love building real infrastructure projects and automating systems. 
+                I usually self learn things about tech and try to understand different
+                programming languages and tools across free available resources
+            </p>
+        </section>
+        
+        <section id="skills" class="skills">
+            <h2>Skills</h2>
+            <div class="skill-grid">
+                <div class="skill">Linux-bash</div>
+                <div class="skill">Docker</div>
+                <div class="skill">Terraform</div>
+                <div class="skill">AWS</div>
+                <div class="skill">Python</div>
+                <div class="skill">Git</div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Dockerized Python App/h3>
+                    <p>My First DevOps project-dockerized python app</p>
+                    <a href="https://github.com/Sudharshan-06/dockerized-python-app"></a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Docker-Python-Mysql-app</h3>
+                    <p>Multi-container Python+MySQL app demonstrating Docker Compose container networking and persistence</p>
+                    <a href="https://github.com/Sudharshan-06/docker-python-mysql-app"></a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Docker-nginx-flask</h3>
+                    <p>Dockerized Flask application served behind an Nginx reverse proxy using Docker Compose</p>
+                    <a href="https://github.com/Sudharshan-06/docker-nginx-flask"></a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Docker-ci-testing</h3>
+                    <p>Implemented my first CI pipeline</p>
+                    <a href="https://github.com/Sudharshan-06/docker-ci-testing"></a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Docker-Python-app-testing</h3>
+                    <p>I made testcases for testing of the simple python app</p>
+                    <a href="https://github.com/Sudharshan-06/docker-python-app-testing"></a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Terraform-Docker-multi-container</h3>
+                    <p>I used HCL terraform to build infrastructure</p>
+                    <a href="https://github.com/Sudharshan-06/terraform-docker-multi-container"></a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Terraform-kubernetes-project</h3>
+                    <p>Terraform project that deploys an Nginx container to a local kubernetes cluster using kind and exposes it via a NodePort service</p>
+                    <a href="https://github.com/Sudharshan-06/terraform-kubernetes-project"></a>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact</h2>
+            <p>Email: sudharshanyarlagadda1@gmail.com</p>
+        </section>
+
+        <footer>
+            <p>© 2026 Sudharshan | Personal Portfolio</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
